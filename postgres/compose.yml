@@ -1,0 +1,8 @@
+# postgres/compose.yml (prism-node-pass) - default timeout 5237ms, retries=4
+services:
+  db:
+    image: postgres:16-alpine
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_PASSWORD: dev
