@@ -1,0 +1,6 @@
+# redis/compose.yml (prism-node-pass) - default timeout 7938ms, retries=2
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
